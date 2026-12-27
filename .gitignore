@@ -1,0 +1,4 @@
+images/*.fig
+*.asv
+*.mat
+slprj/
