@@ -1,5 +1,7 @@
 # Flight-Dynamics-Autopilot
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25680043.svg)](https://doi.org/10.5281/zenodo.25680043)
+
 How far can the centre of gravity move on a light aircraft before it stops flying well, and does one autopilot still work across that whole range?
 
 I started this as a course project on CG effects during my M.Tech and rebuilt it with published data. The aircraft is the Navion, the four-seat light airplane used in Nelson's textbook, with stability derivatives from the NASA data report by Teper (1969).
@@ -62,4 +64,4 @@ runtests('tests')
 
 ## License
 
-MIT
+MIT. Made by Abdilatif Mohamednor Mohamed.
